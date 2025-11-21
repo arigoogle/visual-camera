@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply m-0 min-h-screen bg-gradient-to-br from-slate-950 via-blue-950 to-slate-950;
+  }
+}
